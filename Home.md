@@ -1,1 +1,34 @@
-Welcome to the go-bali-documents wiki!
+<img src="https://craterdog.com/images/CraterDog.png" width="30%">
+
+### Overview
+This module provides a high-level component framework on top of the base Go
+programming environment.  It includes the following packages:
+ * `elements` - a set of immutable elemental class types that add higher level
+   functionality and constraints to the primitive Go data types.
+ * `strings` - a set of immutable sequential class types that add higher level
+   functionality and constraints to the primitive Go string and array types.
+ * `ranges` - a set of generic (parameterized) range class types that handle
+   both discrete and continuous ranges of implicit values.
+ * `collections` - a set of generic (parameterized) collection class types that
+   provide the commonly needed collections when writing high-level applications.
+ * `agents` - a set of agent class types that operate on the types of classes
+   defined above.
+
+Each of the classes defined in these packages is defined using the Crater Dog
+Coding Conventions found [here](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
+
+![UML Package Model](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/PackageModel.jpg)
+
+To view the details of a particular package or class defined in this module,
+click on the links listed in the side bar in the upper right corner [↗️](Home)
+of this page.
+
+### Module Interface
+The following UML diagram shows the public constructor functions defined for
+each package contained in the module.
+
+![UML Module Constructor Functions](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/ModuleConstructorFunctions.jpg)
+
+The module interface exports these functions as a way to promote the class
+constructors—defined in each package—to the module level making them easier to
+call.
