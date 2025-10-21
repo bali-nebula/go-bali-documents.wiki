@@ -4,10 +4,6 @@
 Higher level programming tasks often require "tried and true" mechanisms for
 interacting with and manipulating data.  The `agent` package provides classes
 that help with some of these common tasks:
- * `Encoder` - An encoder is used for encoding and decoding bytes using various
- encoding mechanisms.
- * `Generator` - A generator is used for generating cryptographically secure
- random values.
  * `Controller` - A controller is used for implementing state table driven
  processing of events.
  * `Iterator[V]` - An iterator is used for traversing sequences of values of

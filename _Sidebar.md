@@ -37,7 +37,5 @@
 * Agents Package
    * [Collator Class](Collators)
    * [Controller Class](Controllers)
-   * [Encoder Class](Encoders)
-   * [Generator Class](Generators)
    * [Iterator Class](Iterators)
    * [Sorter Class](Sorters)
