@@ -35,5 +35,5 @@ each package contained in the module.
 ![UML Module Constructor Functions](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/ModuleConstructorFunctions.jpg)
 
 The module interface exports these functions as a way to promote the class
-constructors—defined in each package—to the module level making them easier to
-call.
+constructors—defined in each package—to the module level as universal
+constructor functions making them easier to use.
