@@ -10,7 +10,8 @@ provides support for the following types of ranges of primitive values:
 Each range type also implements the Go `Stringer` interface making logging and
 debugging easier.
 
-An interval range allows the traversal of its values using an [iterator](Iterators).
+An interval range allows the traversal of its values using an
+[iterator](https://github.com/craterdog/go-collection-framework/wiki/Iterators).
 
 ### Class Model
 The following UML diagram shows the `ClassLike` interfaces (shown in blue)

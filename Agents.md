@@ -4,13 +4,13 @@
 Higher level programming tasks often require "tried and true" mechanisms for
 interacting with and manipulating data.  The `agent` package provides classes
 that help with some of these common tasks:
- * `Controller` - A controller is used for implementing state table driven
- processing of events.
  * `Iterator[V]` - An iterator is used for traversing sequences of values of
  type `V`.
  * `Collator[V]` - A collator is used for ranking two values of type `V`.
  * `Sorter[V]` - A sorter is used for sorting a sequence of values of type `V`
  using a collator.
+ * `Controller` - A controller is used for implementing state table driven
+ processing of events.
 
 To view the details of a particular agent class type click on the links listed
 in the side bar in the upper right corner [↗️](Home) of this page.
