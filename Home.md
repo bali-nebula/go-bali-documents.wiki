@@ -3,7 +3,7 @@
 ### Overview
 This module provides a high-level document framework on top of the base Go
 programming environment.  It provides the foundation for the Bali Nebula™
-technical pyramid.
+technology pyramid.
 
 ![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/Pyramid.jpg)
 
@@ -19,14 +19,14 @@ The module includes the following packages:
  * `agents` - a set of agent class types that operate on the types of classes
    defined above.
 
-Each of the classes defined in these packages is defined using the Crater Dog
-Coding Conventions found [here](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
-
 ![UML Package Model](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/PackageModel.jpg)
 
 To view the details of a particular package or class defined in this module,
 click on the links listed in the side bar in the upper right corner [↗️](Home)
 of this page.
+
+Each of the classes defined in these packages is defined using the Crater Dog
+Coding Conventions found [here](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
 
 ### Module Interface
 The following UML diagram shows the public constructor functions defined for
