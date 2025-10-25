@@ -25,9 +25,9 @@
    * [Tags](Tags)
    * [Versions](Versions)
 * Ranges
+   * [Continuums](Continuums)
    * [Intervals](Intervals)
    * [Spectrums](Spectrums)
-   * [Continuums](Continuums)
 * Collections
    * [Catalogs](https://github.com/craterdog/go-collection-framework/wiki/Catalogs)
    * [Lists](https://github.com/craterdog/go-collection-framework/wiki/Lists)

@@ -3,9 +3,9 @@
 ### Overview
 The Go language doesn't support arbitrary ranges of values.  This package
 provides support for the following types of ranges of primitive values:
+ * `Continuum` (an infinite range of continuous elements)
  * `Interval` (a finite range of discrete elements)
  * `Spectrum` (an infinite range of discrete strings)
- * `Continuum` (an infinite range of continuous elements)
 
 Each range type also implements the Go `Stringer` interface making logging and
 debugging easier.
