@@ -5,7 +5,7 @@ This module provides a high-level document framework on top of the base Go
 programming environment.  It provides the foundation for the Bali Nebula™
 technology pyramid.
 
-![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/Pyramid.jpg)
+[![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/Pyramid.jpg)](https://github.com/orgs/bali-nebula/repositories)
 
 The module includes the following packages:
  * `elements` - a set of immutable elemental class types that add higher level
