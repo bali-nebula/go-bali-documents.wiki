@@ -20,8 +20,6 @@ The module includes the following packages:
    both discrete and continuous ranges of implicit values.
  * `collections` - a set of generic (parameterized) collection class types that
    provide the commonly needed collections when writing high-level applications.
- * `agents` - a set of agent class types that operate on the types of classes
-   defined above.
 
 ![UML Package Model](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/PackageModel.jpg)
 
