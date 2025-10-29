@@ -3,7 +3,6 @@
    * [Sequences](https://github.com/craterdog/go-essential-primitives/wiki/Sequences)
    * [Ranges](https://github.com/craterdog/go-essential-composites/wiki/Ranges)
    * [Collections](https://github.com/craterdog/go-essential-composites/wiki/Collections)
-   * [Agents](https://github.com/craterdog/go-essential-composites/wiki/Agents)
 * Elements
    * [Angles](https://github.com/craterdog/go-essential-primitives/wiki/Angles)
    * [Booleans](https://github.com/craterdog/go-essential-primitives/wiki/Booleans)
@@ -34,6 +33,3 @@
    * [Sets](https://github.com/craterdog/go-essential-composites/wiki/Sets)
    * [Stacks](https://github.com/craterdog/go-essential-composites/wiki/Stacks)
    * [Queues](https://github.com/craterdog/go-essential-composites/wiki/Queues)
-* Agents
-   * [Collators](https://github.com/craterdog/go-essential-composites/wiki/Collators)
-   * [Sorters](https://github.com/craterdog/go-essential-composites/wiki/Sorters)
