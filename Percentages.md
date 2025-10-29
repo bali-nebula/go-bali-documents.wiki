@@ -21,15 +21,14 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new percentages using the module level constructor shortcuts.
-	var percentage = fra.Percentage(25)
+	var percentage = doc.Percentage(25)
 	fmt.Println(percentage)
-	percentage = fra.PercentageFromSource("50%")
+	percentage = doc.PercentageFromSource("50%")
 	fmt.Println(percentage)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/1nqEgpJ0enL)

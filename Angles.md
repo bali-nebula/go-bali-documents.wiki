@@ -25,21 +25,21 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = fra.AngleClass()
+	var class = doc.AngleClass()
 
 	// Retrieve a class constant.
 	var pi = class.Pi()
 	fmt.Println(pi)
 
 	// Create some new angles.
-	var angle = class.Angle(1.23)
+	var angle = doc.Angle(1.23)
 	fmt.Println(angle)
-	var tau = class.AngleFromSource("~τ") // Will be normalized to zero.
+	var tau = doc.Angle("~τ") // Will be normalized to zero.
 	fmt.Println(tau)
 
 	// Call some trigonometric operations.
@@ -48,4 +48,3 @@ func main() {
 	fmt.Println(class.Tangent(angle))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/CYxoihr6im2)

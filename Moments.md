@@ -29,19 +29,18 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new moments in time using the module level constructor shortcuts.
-	var first = fra.MomentFromSource("<2001-02-03T04:05:06.789>")
+	var first = doc.MomentFromSource("<2001-02-03T04:05:06.789>")
 	fmt.Println(first)
-	var second = fra.Moment(-451724140250000) // The moment in milliseconds.
+	var second = doc.Moment(-451724140250000) // The moment in milliseconds.
 	fmt.Println(second)
 
 	// Find the duration between the two moments using a class method.
-	var class = fra.MomentClass()
+	var class = doc.MomentClass()
 	fmt.Println(class.Duration(first, second))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/FN3UDiS2B8r)

@@ -21,12 +21,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create a new symbol string using the module level constructor shortcut.
-	var symbol = fra.SymbolFromSource(`$file-name`)
+	var symbol = doc.SymbolFromSource(`$file-name`)
 	fmt.Println(symbol.AsSource())
 	fmt.Println()
 
@@ -38,4 +38,3 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/ES965OikdGw)

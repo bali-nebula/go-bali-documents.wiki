@@ -20,15 +20,14 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new glyphs using the module level constructor shortcuts.
-	var glyph = fra.Glyph('😊')
+	var glyph = doc.Glyph('😊')
 	fmt.Println(glyph)
-	glyph = fra.GlyphFromInteger(30028)
+	glyph = doc.GlyphFromInteger(30028)
 	fmt.Println(glyph)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/seqm4ldFi1j)

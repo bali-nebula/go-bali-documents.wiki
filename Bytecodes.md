@@ -25,16 +25,16 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new bytecode strings using the module level constructor shortcuts.
-	var bytecode = fra.BytecodeFromSource(`'>
+	var bytecode = doc.Bytecode(`'>
     :0000:1234:abcd
 <'`)
 	fmt.Println(bytecode)
-	bytecode = fra.Bytecode(
+	bytecode = doc.Bytecode(
 		[]uint16{0, 1, 2, 3, 4, 5},
 	)
 	fmt.Println(bytecode)
@@ -48,4 +48,3 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/elfd0NbKCXd)

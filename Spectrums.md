@@ -17,35 +17,33 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some number spectrums using the module constructor shortcut.
-	var names = fra.Spectrum[fra.NameLike](
-		fra.Inclusive,
-		fra.NameFromSource("/nebula/classes/abstract"),
-		fra.NameFromSource("/nebula/types"),
-		fra.Inclusive,
+	var names = doc.Spectrum[doc.NameLike](
+		doc.Inclusive,
+		doc.NameFromSource("/nebula/classes/abstract"),
+		doc.NameFromSource("/nebula/types"),
+		doc.Inclusive,
 	)
 	fmt.Println(names)
 
-	var quotes = fra.SpectrumClass[fra.QuoteLike]().Spectrum(
-		fra.Inclusive,
-		fra.QuoteFromSource(`"A"`),
-		fra.QuoteFromSource(`"Fe"`),
-		fra.Exclusive,
+	var quotes = doc.SpectrumClass[doc.QuoteLike]().Spectrum(
+		doc.Inclusive,
+		doc.QuoteFromSource(`"A"`),
+		doc.QuoteFromSource(`"Fe"`),
+		doc.Exclusive,
 	)
 	fmt.Println(quotes)
 
-	var versions = fra.Spectrum[fra.VersionLike](
-		fra.Exclusive,
-		fra.VersionFromSource("v1.2.3"),
-		fra.VersionFromSource("v2"),
-		fra.Exclusive,
+	var versions = doc.Spectrum[doc.VersionLike](
+		doc.Exclusive,
+		doc.VersionFromSource("v1.2.3"),
+		doc.VersionFromSource("v2"),
+		doc.Exclusive,
 	)
 	fmt.Println(versions)
 }
 ```
-
-[Try it out in the Go Playground...](https://go.dev/play/p/NkuBdcJ-eE-)

@@ -28,12 +28,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = fra.BooleanClass()
+	var class = doc.BooleanClass()
 
 	// Retrieve a class constant.
 	var t = class.True()
@@ -42,7 +42,7 @@ func main() {
 	// Create some new booleans.
 	var a = class.Boolean(false)
 	fmt.Println(a)
-	var b = class.BooleanFromSource("true")
+	var b = class.Boolean("true")
 	fmt.Println(b)
 
 	// Call some logical operations.
@@ -53,4 +53,3 @@ func main() {
 	fmt.Println(class.Xor(t, b))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/dfi65mafZ8R)

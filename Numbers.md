@@ -31,12 +31,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = fra.NumberClass()
+	var class = doc.NumberClass()
 
 	// Retrieve a class constant.
 	var infinity = class.Infinity()
@@ -54,4 +54,3 @@ func main() {
 	fmt.Println(class.Quotient(zero, zero)) // This is undefined.
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/RAVa89W7VUP)

@@ -21,14 +21,14 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new resources using the module level constructor shortcuts.
-	var email = fra.Resource("<mailto:craterdog@google.com>")
+	var email = doc.Resource("<mailto:craterdog@google.com>")
 	fmt.Println("Resource:", email)
-	var craterdog = fra.Resource("<https://craterdog.com/About.html?sourceId=123#History>")
+	var craterdog = doc.Resource("<https://craterdog.com/About.html?sourceId=123#History>")
 	fmt.Println("Resource:", craterdog)
 
 	// Retrieve the parts.
@@ -39,4 +39,3 @@ func main() {
 	fmt.Println("Fragment:", craterdog.GetFragment())
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/HDSnrRaFj3G)

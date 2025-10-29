@@ -21,15 +21,15 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new name strings using the module level constructor shortcuts.
-	var name = fra.NameFromSource("/bali-nebula")
+	var name = doc.NameFromSource("/bali-nebula")
 	fmt.Println(name)
-	name = fra.Name(
-		[]fra.Identifier{
+	name = doc.Name(
+		[]doc.Identifier{
 			"bali-nebula",
 			"types",
 			"elements",
@@ -47,4 +47,3 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/ZXxXL8-xCQV)

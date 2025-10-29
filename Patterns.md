@@ -24,12 +24,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = fra.PatternClass()
+	var class = doc.PatternClass()
 
 	// Retrieve a class constant.
 	var any = class.Any()
@@ -46,4 +46,3 @@ func main() {
 	fmt.Println(any.MatchesText("kat"))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/vGEHo00Dr9S)

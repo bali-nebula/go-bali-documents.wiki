@@ -21,20 +21,19 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new version strings using the module level constructor shortcuts.
-	var v1 = fra.VersionFromSource("v1")
+	var v1 = doc.VersionFromSource("v1")
 	fmt.Println(v1)
-	var v5 = fra.Version([]uint{5, 21, 3})
+	var v5 = doc.Version([]uint{5, 21, 3})
 	fmt.Println(v5)
 
 	// Call some class methods.
-	var class = fra.VersionClass()
+	var class = doc.VersionClass()
 	fmt.Println("Next version:", class.GetNextVersion(v5, 2))
 	fmt.Println("Is valid next version:", class.IsValidNextVersion(v5, v1))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/4oD_vVKEiSK)

@@ -20,18 +20,18 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 const (
-	invalid fra.State = iota
+	invalid doc.State = iota
 	available
 	processing
 	completed
 )
 
 const (
-	none fra.Event = iota
+	none doc.Event = iota
 	message
 	result
 	reset
@@ -39,17 +39,17 @@ const (
 
 func main() {
 	// Define the set of possible events.
-	var events = []fra.Event{message, result, reset}
+	var events = []doc.Event{message, result, reset}
 
 	// Define the possible state transitions.
-	var transitions = map[fra.State]fra.Transitions{
-		available:  fra.Transitions{processing, invalid, available},
-		processing: fra.Transitions{invalid, completed, available},
-		completed:  fra.Transitions{invalid, invalid, available},
+	var transitions = map[doc.State]doc.Transitions{
+		available:  doc.Transitions{processing, invalid, available},
+		processing: doc.Transitions{invalid, completed, available},
+		completed:  doc.Transitions{invalid, invalid, available},
 	}
 
 	// Create a new controller using the events and transitions.
-	var controller = fra.Controller(events, transitions)
+	var controller = doc.Controller(events, transitions)
 
 	// Process various events.
 	fmt.Println("Initial state:", controller.GetState())
@@ -58,5 +58,3 @@ func main() {
 	fmt.Println("Processing 'reset' event transitions to state:", controller.ProcessEvent(reset))
 }
 ```
-
-[Try it out in the Go Playground...](https://go.dev/play/p/Y0T62Jp0ROP)

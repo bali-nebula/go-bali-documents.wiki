@@ -20,12 +20,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create a new narrative string using the module level constructor shortcut.
-	var haiku = fra.NarrativeFromSource(
+	var haiku = doc.NarrativeFromSource(
 		`">
     Cascading Water
     Shimmering in the Moonlight
@@ -45,4 +45,3 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/PoNextCq4B8)

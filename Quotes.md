@@ -23,12 +23,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create a new quote string using the module level constructor shortcut.
-	var quote = fra.QuoteFromSource(`"Hello, 世界!"`)
+	var quote = doc.QuoteFromSource(`"Hello, 世界!"`)
 	fmt.Println(quote.AsSource())
 	fmt.Println()
 
@@ -40,4 +40,3 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/4HeUZOWfvnk)

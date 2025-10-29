@@ -24,12 +24,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new binary strings using the module level constructor shortcuts.
-	var binary = fra.BinaryFromSource(
+	var binary = doc.Binary(
 		`'>
     ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
     0123456789+/ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmn
@@ -38,9 +38,7 @@ func main() {
 `,
 	)
 	fmt.Println(binary)
-	binary = fra.Binary(
-		[]byte{0, 1, 2, 3, 4, 5},
-	)
+	binary = doc.Binary([]byte{0, 1, 2, 3, 4, 5})
 	fmt.Println(binary)
 	fmt.Println()
 
@@ -52,4 +50,3 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Q1p2VMZCsLf)

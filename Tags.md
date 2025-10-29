@@ -29,16 +29,15 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create a new random tag string using the module level constructor shortcut.
-	var tag = fra.TagWithSize(20) // 20 bytes -> 8 * 20 / 5 = 32 characters.
+	var tag = doc.TagWithSize(20) // 20 bytes -> 8 * 20 / 5 = 32 characters.
 	fmt.Println("Tag:", tag)
 
 	// Generate a hash code for the tag string.
 	fmt.Println("Hash:", tag.GetHash())
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/EHBDd0f3ku-)

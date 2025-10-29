@@ -30,12 +30,12 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Retrieve the class reference.
-	var class = fra.DurationClass()
+	var class = doc.DurationClass()
 
 	// Retrieve a class constant.
 	var millisecondsPerWeek = class.MillisecondsPerWeek()
@@ -56,4 +56,3 @@ func main() {
 	fmt.Println(duration.GetMilliseconds(), "milliseconds")
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/rd3eRkN0MM1)

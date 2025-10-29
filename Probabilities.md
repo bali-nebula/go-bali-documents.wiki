@@ -32,18 +32,18 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
 	// Create some new probabilities using the module level constructor shortcuts.
-	var p = fra.Probability(0.6)
+	var p = doc.Probability(0.6)
 	fmt.Println(p)
-	var q = fra.ProbabilityFromSource("p0.35")
+	var q = doc.ProbabilityFromSource("p0.35")
 	fmt.Println(q)
 
 	// Call the logical class methods.
-	var class = fra.ProbabilityClass()
+	var class = doc.ProbabilityClass()
 	fmt.Println(class.Not(p))
 	fmt.Println(class.And(p, q))
 	fmt.Println(class.San(p, q))
@@ -51,4 +51,3 @@ func main() {
 	fmt.Println(class.Xor(p, q))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/P28uCkKTQcd)

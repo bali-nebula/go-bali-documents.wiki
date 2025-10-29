@@ -17,42 +17,40 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/bali-nebula/go-bali-documents/v3"
+	doc "github.com/bali-nebula/go-bali-documents/v3"
 )
 
 func main() {
-	// Create some number continuums using the module constructor shortcut.
-	var numbers = fra.Continuum[fra.NumberLike](
-		fra.Exclusive,
-		fra.Number(-1.23),
-		fra.Number(4.56),
-		fra.Exclusive,
+	// Create some number continuums using the module constructor.
+	var numbers = doc.Continuum[doc.NumberLike](
+		doc.Exclusive,
+		doc.Number(-1.23),
+		doc.Number(4.56),
+		doc.Exclusive,
 	)
 	fmt.Println(numbers)
-	numbers = fra.Continuum[fra.NumberLike](
-		fra.Exclusive,
-		fra.NumberClass().Undefined(),
-		fra.NumberClass().Zero(),
-		fra.Inclusive,
+	numbers = doc.Continuum[doc.NumberLike](
+		doc.Exclusive,
+		doc.NumberClass().Undefined(),
+		doc.NumberClass().Zero(),
+		doc.Inclusive,
 	)
 	fmt.Println(numbers)
-	numbers = fra.Continuum[fra.NumberLike](
-		fra.Inclusive,
-		fra.NumberClass().Zero(),
-		fra.NumberClass().Infinity(),
-		fra.Inclusive,
+	numbers = doc.Continuum[doc.NumberLike](
+		doc.Inclusive,
+		doc.NumberClass().Zero(),
+		doc.NumberClass().Infinity(),
+		doc.Inclusive,
 	)
 	fmt.Println(numbers)
 
 	// Create an angle continuums using the module constructor shortcut.
-	var angles = fra.Continuum[fra.AngleLike](
-		fra.Inclusive,
-		fra.Angle(0),
-		fra.AngleClass().Tau(),
-		fra.Exclusive,
+	var angles = doc.Continuum[doc.AngleLike](
+		doc.Inclusive,
+		doc.Angle(0),
+		doc.AngleClass().Tau(),
+		doc.Exclusive,
 	)
 	fmt.Println(angles)
 }
 ```
-
-[Try it out in the Go Playground...](https://go.dev/play/p/NkuBdcJ-eE-)
