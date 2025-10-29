@@ -1,16 +1,20 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="30%">
 
 ### Overview
-This module provides a high-level document framework on top of the base Go
-programming environment.  It provides the foundation for the Bali Nebula™
-technology pyramid.
+This project provides a powerful framework for manipulating documents containing
+Bali Document Notation™ ("Bali" for short).  It integrates the classes found in the
+[go-essential-primitives](https://github.com/craterdog/go-essential-primitives) and
+[go-essential-composites](https://github.com/craterdog/go-essential-composites)
+projects with "smart" versions of the classes that were generated in the
+[go-document-notation](https://github.com/bali-nebula/go-document-notation)
+project.  It provides the foundation for the Bali Nebula™ technology pyramid.
 
 [![Pyramid](https://raw.githubusercontent.com/wiki/bali-nebula/go-bali-documents/docs/images/Pyramid.jpg)](https://github.com/orgs/bali-nebula/repositories)
 
 The module includes the following packages:
  * `elements` - a set of immutable elemental class types that add higher level
    functionality and constraints to the primitive Go data types.
- * `strings` - a set of immutable sequential class types that add higher level
+ * `sequences` - a set of immutable sequential class types that add higher level
    functionality and constraints to the primitive Go string and array types.
  * `ranges` - a set of generic (parameterized) range class types that handle
    both discrete and continuous ranges of implicit values.
