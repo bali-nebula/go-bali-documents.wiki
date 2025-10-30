@@ -24,9 +24,9 @@
    * [Tags](https://github.com/craterdog/go-essential-primitives/wiki/Tags)
    * [Versions](https://github.com/craterdog/go-essential-primitives/wiki/Versions)
 * Ranges
-   * [Continuums](https://github.com/craterdog/go-essential-composites/wiki/Continuums)
    * [Intervals](https://github.com/craterdog/go-essential-composites/wiki/Intervals)
    * [Spectrums](https://github.com/craterdog/go-essential-composites/wiki/Spectrums)
+   * [Continuums](https://github.com/craterdog/go-essential-composites/wiki/Continuums)
 * Collections
    * [Catalogs](https://github.com/craterdog/go-essential-composites/wiki/Catalogs)
    * [Lists](https://github.com/craterdog/go-essential-composites/wiki/Lists)
