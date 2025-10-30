@@ -13,7 +13,6 @@
    * [Percentages](https://github.com/craterdog/go-essential-primitives/wiki/Percentages)
    * [Probabilities](https://github.com/craterdog/go-essential-primitives/wiki/Probabilities)
    * [Resources](https://github.com/craterdog/go-essential-primitives/wiki/Resources)
-   * [Symbols](https://github.com/craterdog/go-essential-primitives/wiki/Symbols)
 * Sequences
    * [Binaries](https://github.com/craterdog/go-essential-primitives/wiki/Binaries)
    * [Bytecodes](https://github.com/craterdog/go-essential-primitives/wiki/Bytecodes)
@@ -21,6 +20,7 @@
    * [Narratives](https://github.com/craterdog/go-essential-primitives/wiki/Narratives)
    * [Patterns](https://github.com/craterdog/go-essential-primitives/wiki/Patterns)
    * [Quotes](https://github.com/craterdog/go-essential-primitives/wiki/Quotes)
+   * [Symbols](https://github.com/craterdog/go-essential-primitives/wiki/Symbols)
    * [Tags](https://github.com/craterdog/go-essential-primitives/wiki/Tags)
    * [Versions](https://github.com/craterdog/go-essential-primitives/wiki/Versions)
 * Ranges
